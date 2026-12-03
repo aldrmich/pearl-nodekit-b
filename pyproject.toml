@@ -1,0 +1,5 @@
+[project]
+name = "pearl-nodekit-b"
+version = "0.1.0"
+description = "ComfyUI custom node runtime helper"
+requires-python = ">=3.8"
